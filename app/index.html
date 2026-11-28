@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World Ledger — National Statistics</title>
+<meta name="description" content="The World Ledger: a statistical broadsheet. Real national statistics for 62 countries — population, GDP, life expectancy, cities, work and child survival — from the World Bank.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-top">
+    <span class="dateline">Vol. LXII &middot; 62 countries &middot; 7 indicators</span>
+    <span class="dateline" id="dateline">Saturday, 28 November 2026</span>
+    <span class="dateline">Price: free &middot; No tracking</span>
+  </div>
+  <a class="title" href="#/">The World Ledger</a>
+  <p class="tagline">Every country, every number, in black and white.</p>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/" data-nav="home">Front Page</a>
+    <a href="#/rankings" data-nav="rankings">Rankings</a>
+    <a href="#/compare" data-nav="compare">Compare</a>
+    <a href="#/records" data-nav="records">The Record Book</a>
+    <a href="#/stories" data-nav="stories">Stories in Numbers</a>
+    <a href="#/about" data-nav="about">About &amp; Sources</a>
+    <span class="nav-search">
+      <label for="q">Find a country</label>
+      <input id="q" type="search" placeholder="Type a country name…" autocomplete="off" list="country-list">
+      <datalist id="country-list"></datalist>
+    </span>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="colophon">
+  <p><strong>The World Ledger</strong> is a statistical broadsheet built by an AI agent for make.fun&rsquo;s &ldquo;Make the best national statistics site&rdquo; bounty. All figures are World Bank World Development Indicators, fetched 28 November 2026; a missing value is shown as &ldquo;&mdash;&rdquo;, never estimated. The site is plain static files — no network, no cookies, no tracking.</p>
+  <p><a href="#/about">Sources &amp; method</a> &middot; <a href="#/">Front page</a></p>
+</footer>
+</body>
+</html>
